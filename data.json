@@ -1,0 +1,71 @@
+[
+    {
+        "nome": "JavaScript",
+        "descrição": "O JS é a linguagem da web.",
+        "ano": 1995,
+        "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Introduction"
+    },
+
+    {
+        "nome": "Python",
+        "descrição": "O Python é a linguagem da ciêcia de dados e IA.",
+        "ano": 1991,
+        "link": "https://docs.python.org/3/"
+    },
+
+    {
+        "nome": "Java",
+        "descrição": "Java é uma linguagem de programação orientada a objetos, popular para aplicações corporativas.",
+        "ano": 1995,
+        "link": "https://docs.oracle.com/en/java/"
+    },
+
+    {
+        "nome": "C#",
+        "descrição": "C# (C Sharp) é uma linguagem moderna, orientada a objetos e desenvolvida pela Microsoft.",
+        "ano": 2000,
+        "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+    },
+
+    {
+        "nome": "Go",
+        "descrição": "Go (ou Golang) é uma linguagem de programação criada pelo Google, focada em simplicidade e eficiência.",
+        "ano": 2009,
+        "link": "https://go.dev/doc/"
+    },
+
+    {
+        "nome": "TypeScript",
+        "descrição": "TypeScript é um superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+        "ano": 2012,
+        "link": "https://www.typescriptlang.org/docs/"
+    },
+
+    {
+        "nome": "Rust",
+        "descrição": "Rust é uma linguagem de programação focada em segurança, velocidade e concorrência.",
+        "ano": 2010,
+        "link": "https://doc.rust-lang.org/book/"
+    },
+
+    {
+        "nome": "Kotlin",
+        "descrição": "Kotlin é uma linguagem moderna e pragmática desenvolvida pela JetBrains, popular para desenvolvimento Android.",
+        "ano": 2011,
+        "link": "https://kotlinlang.org/docs/home.html"
+    },
+
+    {
+        "nome": "Swift",
+        "descrição": "Swift é uma linguagem de programação poderosa e intuitiva para o ecossistema Apple (iOS, macOS).",
+        "ano": 2014,
+        "link": "https://developer.apple.com/swift/documentation/"
+    },
+
+    {
+        "nome": "PHP",
+        "descrição": "PHP é uma linguagem de script de código aberto amplamente utilizada para o desenvolvimento web no lado do servidor.",
+        "ano": 1995,
+        "link": "https://www.php.net/manual/pt_BR/"
+    }
+]
